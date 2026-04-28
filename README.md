@@ -32,7 +32,7 @@
 
 1.  **克隆仓库**：
     ```bash
-    git clone [https://github.com/your-username/food-recommendation-system.git](https://github.com/your-username/food-recommendation-system.git)
+    git clone [https://github.com/Garciahyper/data-and-science-work/tree/main](https://github.com/Garciahyper/data-and-science-work/tree/main)
     ```
 2.  **运行项目**：
     直接在任意现代浏览器（Chrome, Edge, Safari）中双击打开 `food_recommendation.html` 文件即可运行。
